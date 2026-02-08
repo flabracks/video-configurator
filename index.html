@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Configurator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="configurator">
+
+    <div class="controls">
+      <div class="group">
+        <p>Model</p>
+        <button data-model="EPP">EPP</button>
+        <button data-model="F15">F15</button>
+        <button data-model="F50">F50</button>
+      </div>
+
+      <div class="group">
+        <p>Size</p>
+        <button data-size="S">S</button>
+        <button data-size="M">M</button>
+        <button data-size="L">L</button>
+      </div>
+    </div>
+
+    <div class="viewer">
+      <video
+        id="video"
+        autoplay
+        loop
+        muted
+        playsinline
+      ></video>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

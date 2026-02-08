@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+}
+
+.configurator {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 12px;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.group {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.group p {
+  margin: 0 6px 0 0;
+  font-size: 14px;
+}
+
+button {
+  padding: 6px 10px;
+  border: none;
+  background: #333;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+button.active {
+  background: #fff;
+  color: #000;
+}
+
+.viewer {
+  display: flex;
+  justify-content: center;
+}
+
+video {
+  width: 100%;
+  background: black;
+  border-radius: 6px;
+}
